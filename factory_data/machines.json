@@ -1,0 +1,44 @@
+{
+  "machines": {
+    "Build_AssemblerMk1_C": {
+      "name": "Assembler",
+      "speed": 1.0,
+      "power_consumption_mw": 15.0
+    },
+    "Build_Blender_C": {
+      "name": "Blender",
+      "speed": 1.0,
+      "power_consumption_mw": 75.0
+    },
+    "Build_ConstructorMk1_C": {
+      "name": "Constructor",
+      "speed": 1.0,
+      "power_consumption_mw": 4.0
+    },
+    "Build_FoundryMk1_C": {
+      "name": "Foundry",
+      "speed": 1.0,
+      "power_consumption_mw": 16.0
+    },
+    "Build_ManufacturerMk1_C": {
+      "name": "Manufacturer",
+      "speed": 1.0,
+      "power_consumption_mw": 55.0
+    },
+    "Build_OilRefinery_C": {
+      "name": "Refinery",
+      "speed": 1.0,
+      "power_consumption_mw": 30.0
+    },
+    "Build_Packager_C": {
+      "name": "Packager",
+      "speed": 1.0,
+      "power_consumption_mw": 10.0
+    },
+    "Build_SmelterMk1_C": {
+      "name": "Smelter",
+      "speed": 1.0,
+      "power_consumption_mw": 4.0
+    }
+  }
+}
